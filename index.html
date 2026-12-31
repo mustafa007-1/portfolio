@@ -16,9 +16,11 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
 <script type="module" src="js/main.js"></script>
 </head>
 <body>
+<canvas id="space" data-photo="assets/portrait.webp" aria-hidden="true"></canvas>
 <a class="skip" href="#work">Skip to my work</a>
 
 <header class="bar">
@@ -43,10 +45,21 @@
       </p>
       <p class="profiles"><a href="https://github.com/mustafa007-1">GitHub</a> <a href="https://www.linkedin.com/in/mustafawaheed">LinkedIn</a> <a href="mailto:mustafarajpoot578@gmail.com">Email</a></p>
     </div>
-    <picture class="portrait">
-      <source srcset="assets/mustafa.webp" type="image/webp">
-      <img src="assets/mustafa.jpg" width="960" height="1280" alt="Mustafa Waheed in a white shirt, standing in sunlight against a grey wall" fetchpriority="high">
-    </picture>
+    <div class="stage">
+      <div class="portrait" data-thing="portrait">
+        <picture>
+          <source srcset="assets/portrait.webp" type="image/webp">
+          <img src="assets/portrait.jpg" width="880" height="880" alt="Mustafa Waheed in a white shirt, standing in sunlight against a grey wall" fetchpriority="high">
+        </picture>
+      </div>
+      <i aria-hidden="true" class="thing pin" data-thing="pin" data-z="2.5" data-turn="0.25"></i>
+      <i aria-hidden="true" class="thing pad" data-thing="pad" data-z="3" data-turn="0.15"></i>
+      <i aria-hidden="true" class="thing phone" data-thing="phone" data-z="1.5" data-turn="-0.35"></i>
+      <i aria-hidden="true" class="thing cone" data-thing="cone" data-z="-2" data-turn="0.5"></i>
+      <p class="chip one"><b>3</b> projects live</p>
+      <p class="chip two">Python</p>
+      <p class="chip three">Unity 6</p>
+    </div>
   </section>
 
   <section id="work" class="work">
@@ -144,6 +157,7 @@
   <section id="about" class="about">
     <div>
       <h2>About me</h2>
+      <i aria-hidden="true" class="thing cap" data-thing="cap" data-turn="0.3"></i>
       <p>I’m in the 7th semester of BS Artificial Intelligence at Bahria University, Islamabad. I like problems close to home: which housing society is safe, which road is breaking up, what a sentence means when it mixes Urdu and English.</p>
       <p>I care about finishing. A project counts when someone else can use it, so most of mine have a link, tests and a clear readme.</p>
       <p>I’m looking for internships in AI, computer vision, data and software.</p>
@@ -168,6 +182,7 @@
   </section>
 
   <section id="agency" class="agency">
+    <i aria-hidden="true" class="thing browser" data-thing="browser" data-turn="-0.45"></i>
     <h2>VELOQ is my agency</h2>
     <p>If you need a website for your business, that’s where to find me. VELOQ designs and builds websites from Islamabad.</p>
     <p class="actions"><a class="button" href="https://veloq-one.vercel.app/">Visit VELOQ</a></p>
@@ -177,6 +192,7 @@
   <section id="contact" class="contact">
     <div>
       <h2>Write to me</h2>
+      <i aria-hidden="true" class="thing bubble" data-thing="bubble" data-turn="0.35"></i>
       <p>About an internship, a project or a question.</p>
       <p class="address"><a href="mailto:mustafarajpoot578@gmail.com">mustafarajpoot578@gmail.com</a> <button type="button" id="copy" class="text-button">Copy</button></p>
       <p class="links"><a href="https://www.linkedin.com/in/mustafawaheed">LinkedIn</a> <a href="https://github.com/mustafa007-1">GitHub</a></p>

@@ -4,7 +4,7 @@ My portfolio: maps, games and apps you can open, and a live demo of my Roman Urd
 
 ![The opening of the page: my name and portrait](assets/share.jpg)
 
-Plain HTML, CSS and JavaScript. There is no framework and no build step, so any static host can serve the folder as it is.
+Plain HTML, CSS and JavaScript, with [three.js](https://threejs.org) for the 3D. There is no build step, so any static host can serve the folder as it is.
 
 ## What is on the page
 
@@ -35,6 +35,9 @@ js/
   parser.js         JavaScript port of Roman Urdu Parser 0.1.0
   describe.js       turns the parser's answer into the rows on the page
   main.js           demo, ads, menu and contact form
+  scene.js          the 3D layer: portrait, glow, grid and the floating objects
+  depth.js          posters that lean, sections that turn into place, the thick name
+vendor/             three.js 0.170.0 and its licence
 assets/             photo, posters, clips, ads, resume and fonts
 tests/              run with npm test
 ```
@@ -43,6 +46,7 @@ tests/              run with npm test
 
 - **Text or links:** edit `index.html`.
 - **Colours:** change the values under `:root` in `style.css`.
+- **3D objects:** each one is an `<i data-thing="...">` in `index.html`. Move or resize it in `style.css` and the object follows. The shapes are in `js/scene.js`.
 - **Resume:** replace `assets/Mustafa_Waheed_Resume.pdf` and keep the name.
 - **A new poster:** copy an `<article>` in the Work section and add `name.webp`, `name-clip.mp4` (short and silent) and `name-ad.mp4` (with sound) to `assets`. Use the same `name` in `data-film`.
 
@@ -52,8 +56,8 @@ tests/              run with npm test
 
 ## Accessibility
 
-Works with a keyboard, has a skip link and text alternatives, and does not move for people who ask their device for less motion. The silent clips do not load in data-saver mode.
+Works with a keyboard, has a skip link and text alternatives, and stays still for people who ask their device for less motion. On a device without WebGL, or in data-saver mode, the page shows a plain round portrait instead of the 3D layer.
 
 ## Licence
 
-© 2026 Mustafa Waheed. All rights reserved, except the parser port (MIT) and the fonts (OFL). See [LICENSE](LICENSE).
+© 2026 Mustafa Waheed. All rights reserved, except the parser port (MIT), three.js (MIT) and the fonts (OFL). See [LICENSE](LICENSE).

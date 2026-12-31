@@ -1,7 +1,20 @@
 import { parseDateTime, parseAmount } from './parser.js';
 import { describe } from './describe.js';
+import { addDepth } from './depth.js';
 
 const $ = (selector) => document.querySelector(selector);
+
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const saver = navigator.connection?.saveData;
+
+// ---------- The 3D layer. If a device can't draw it, the page keeps its plain round portrait. ----------
+
+if (!saver) {
+  import('./scene.js')
+    .then((scene) => scene.start($('#space'), { still: calm.matches }))
+    .catch((error) => { document.documentElement.classList.remove('three'); console.info('Showing the page without 3D:', error.message); });
+}
+if (!calm.matches) addDepth();
 
 // ---------- Say it the way you talk ----------
 
@@ -31,8 +44,6 @@ show();
 
 // ---------- Ads: a silent clip while a poster is on screen, the whole ad with sound on a click ----------
 
-const calm = matchMedia('(prefers-reduced-motion: reduce)');
-const saver = navigator.connection?.saveData;
 const watcher = new IntersectionObserver((entries) => {
   for (const { target, isIntersecting } of entries) {
     const video = target.querySelector('video');

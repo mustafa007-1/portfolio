@@ -8,3 +8,5 @@ Exceptions:
   License: https://github.com/mustafa007-1/roman-urdu-parser/blob/main/LICENSE
 - The fonts Mona Sans and Noto Nastaliq Urdu are under the SIL Open Font License.
   See the two OFL.txt files in assets/fonts.
+- The files in vendor/ are from three.js, under the MIT License. See
+  vendor/three-LICENSE.txt.

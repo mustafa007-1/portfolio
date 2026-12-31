@@ -18,6 +18,18 @@ test('every file the page uses exists', () => {
   for (const file of used) assert.ok(existsSync(new URL(file, root)), file);
 });
 
+test('every script the page loads exists, and every 3D object has a shape', () => {
+  const scene = readFileSync(new URL('js/scene.js', root), 'utf8');
+  for (const name of ['main', 'scene', 'depth']) {
+    const code = readFileSync(new URL(`js/${name}.js`, root), 'utf8');
+    for (const [, file] of code.matchAll(/(?:from |import\()'(\.[^']+)'/g)) assert.ok(existsSync(new URL(file, new URL('js/', root))), file);
+  }
+  const { three } = JSON.parse(html.match(/<script type="importmap">(.+?)<\/script>/)[1]).imports;
+  assert.ok(existsSync(new URL(three, root)));
+  assert.ok(existsSync(new URL(html.match(/data-photo="([^"]+)"/)[1], root)));
+  for (const [, thing] of html.matchAll(/data-thing="(\w+)"/g)) assert.ok(thing === 'portrait' || scene.includes(`  ${thing}() {`), thing);
+});
+
 test('every link inside the page has a target', () => {
   for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.match(html, new RegExp(`id="${id}"`), id);
 });
