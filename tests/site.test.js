@@ -34,12 +34,13 @@ test('every link inside the page has a target', () => {
   for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.match(html, new RegExp(`id="${id}"`), id);
 });
 
-test('people can reach me on WhatsApp, and my email is not on the page', () => {
+test('people can reach me on WhatsApp, and no number or email is written on the page', () => {
   const main = readFileSync(new URL('js/main.js', root), 'utf8');
-  assert.equal(html.match(/https:\/\/wa\.me\/923075367326"/g).length, 2);
-  assert.match(html, /\+92 307 5367326/);
-  assert.match(main, /\+92 307 5367326/);
+  assert.equal(html.match(/href="https:\/\/wa\.me\/923075367326"/g).length, 2);
+  assert.match(main, /https:\/\/wa\.me\/923075367326/);
+  assert.doesNotMatch(html.replace(/<[^>]+>/g, ' '), /\+?92[ -]?3\d\d|\b03\d\d[ -]?\d{7}/);
   assert.doesNotMatch(html + main, /mailto:|@gmail/);
+  for (const [, icon] of html.matchAll(/<use href="#([^"]+)"/g)) assert.ok(html.includes(`<symbol id="${icon}"`), icon);
 });
 
 test('the demo explains a sentence', () => {

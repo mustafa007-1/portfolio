@@ -37,7 +37,7 @@ js/
   main.js           demo, ads, menu and contact form
   scene.js          the 3D layer: portrait, glow, grid and the floating objects
   depth.js          posters that lean, sections that turn into place, the thick name
-vendor/             three.js 0.170.0 and its licence
+vendor/             three.js 0.170.0, and the licences of what I use
 assets/             photo, posters, clips, ads, resume and fonts
 tests/              run with npm test
 ```
@@ -60,4 +60,4 @@ Works with a keyboard, has a skip link and text alternatives, and stays still fo
 
 ## Licence
 
-© 2026 Mustafa Waheed. All rights reserved, except the parser port (MIT), three.js (MIT) and the fonts (OFL). See [LICENSE](LICENSE).
+© 2026 Mustafa Waheed. All rights reserved, except the parser port (MIT), three.js and Tabler Icons (MIT) and the fonts (OFL). See [LICENSE](LICENSE).

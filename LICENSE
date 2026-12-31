@@ -10,3 +10,5 @@ Exceptions:
   See the two OFL.txt files in assets/fonts.
 - The files in vendor/ are from three.js, under the MIT License. See
   vendor/three-LICENSE.txt.
+- The link icons are Tabler Icons, under the MIT License. See
+  vendor/tabler-icons-LICENSE.txt.

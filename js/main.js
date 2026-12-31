@@ -84,20 +84,11 @@ for (const id of links.keys()) spy.observe(document.getElementById(id));
 
 // ---------- Contact ----------
 
-const WHATSAPP = '+92 307 5367326';
-$('#copy').addEventListener('click', async (e) => {
-  try {
-    await navigator.clipboard.writeText(WHATSAPP);
-    e.target.textContent = 'Copied';
-  } catch {
-    e.target.textContent = 'Select the number to copy it';
-  }
-  setTimeout(() => { e.target.textContent = 'Copy'; }, 2500);
-});
+const WHATSAPP = 'https://wa.me/923075367326';
 $('#form').addEventListener('submit', (e) => {
   e.preventDefault();
   const { name, message } = Object.fromEntries(new FormData(e.target));
   const text = encodeURIComponent(`${message.trim()}\n\n${name.trim()}`);
-  window.open(`https://wa.me/${WHATSAPP.replace(/\D/g, '')}?text=${text}`, '_blank', 'noopener');
-  $('#hint').textContent = `If WhatsApp did not open, message me at ${WHATSAPP}.`;
+  window.open(`${WHATSAPP}?text=${text}`, '_blank', 'noopener');
+  $('#hint').textContent = 'If WhatsApp did not open, use the WhatsApp link on this page.';
 });
