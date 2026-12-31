@@ -34,7 +34,13 @@ test('every link inside the page has a target', () => {
   for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.match(html, new RegExp(`id="${id}"`), id);
 });
 
-test('the phone number is not on the page', () => assert.doesNotMatch(html, /\+?92[ -]?3\d\d|\b03\d\d[ -]?\d{7}/));
+test('people can reach me on WhatsApp, and my email is not on the page', () => {
+  const main = readFileSync(new URL('js/main.js', root), 'utf8');
+  assert.equal(html.match(/https:\/\/wa\.me\/923075367326"/g).length, 2);
+  assert.match(html, /\+92 307 5367326/);
+  assert.match(main, /\+92 307 5367326/);
+  assert.doesNotMatch(html + main, /mailto:|@gmail/);
+});
 
 test('the demo explains a sentence', () => {
   assert.deepEqual(say('kal shaam 5 se 7 baje class'), { When: 'Tomorrow, Friday 18 December, 5:00 pm to 7:00 pm', What: 'class' });

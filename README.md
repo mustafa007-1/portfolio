@@ -15,7 +15,7 @@ Plain HTML, CSS and JavaScript, with [three.js](https://threejs.org) for the 3D.
 | More projects | Five smaller projects with links to the code |
 | About | Experience, education, certificates and tools |
 | Agency | VELOQ, my web agency |
-| Contact | Email, LinkedIn, GitHub, and a form that opens an email with the message filled in |
+| Contact | WhatsApp, LinkedIn, GitHub, and a form that opens WhatsApp with the message filled in |
 
 ## Run it
 
