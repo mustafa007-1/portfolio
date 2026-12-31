@@ -200,12 +200,12 @@ function wall() {
       varying vec2 p; uniform vec3 sun; uniform vec2 lamp, hand; uniform float scroll, power;
       float lines(vec2 q, float width){ vec2 d = abs(fract(q) - 0.5); vec2 w = fwidth(q); vec2 l = smoothstep(0.5 - w * width, vec2(0.5), d); return max(l.x, l.y); }
       void main(){
-        vec2 q = (p + vec2(0.0, -scroll)) / 1.15;
-        float g = lines(q, 1.5);
+        vec2 q = (p + vec2(0.0, -scroll)) / 0.58;
+        float g = lines(q, 1.3);
         float near = exp(-dot(p - lamp, p - lamp) / 42.0) * power;
         float touch = exp(-dot(p - hand, p - hand) / 9.0);
         vec3 c = mix(vec3(0.62, 0.62, 0.54), sun, clamp(near * 1.2 + touch, 0.0, 1.0));
-        float a = g * (0.07 + 0.30 * near + 0.34 * touch) + 0.10 * near + 0.05 * touch;
+        float a = g * (0.055 + 0.23 * near + 0.28 * touch) + 0.10 * near + 0.05 * touch;
         gl_FragColor = vec4(c, a);
       }`,
   });
