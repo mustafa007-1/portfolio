@@ -1,0 +1,1087 @@
+{
+ "now": "2026-12-17T10:00:00",
+ "dates": [
+  {
+   "text": "kal bank jana hai",
+   "date": "2026-12-18",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": "bank jana hai"
+  },
+  {
+   "text": "parson bank jana hai",
+   "date": "2026-12-19",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "aaj bank",
+   "date": "2026-12-17",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "juma ko bank",
+   "date": "2026-12-18",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": "bank"
+  },
+  {
+   "text": "jumme ko bank",
+   "date": "2026-12-18",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "pir ko bank",
+   "date": "2026-12-21",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "agle jumme ko bank",
+   "date": "2026-12-18",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "itwar ko safai",
+   "date": "2026-12-20",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "3 din baad bank",
+   "date": "2026-12-20",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "teen din baad bank",
+   "date": "2026-12-20",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": "bank"
+  },
+  {
+   "text": "do hafte baad",
+   "date": "2026-12-31",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "agle hafte",
+   "date": "2026-12-24",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "agle mahine",
+   "date": "2027-01-17",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "agle mahine ki 5 ko kiraya",
+   "date": "2027-01-05",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": "kiraya"
+  },
+  {
+   "text": "is mahine ki 25 tareekh ko",
+   "date": "2026-12-25",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": ""
+  },
+  {
+   "text": "agle mahine 5 baje",
+   "date": "2027-01-17",
+   "time": "17:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "25 tareekh ko fees",
+   "date": "2026-12-25",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "bees tareekh ko fees",
+   "date": "2026-12-20",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": "fees"
+  },
+  {
+   "text": "kal petrol",
+   "date": "2026-12-16",
+   "time": null,
+   "past": true,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "parson petrol",
+   "date": "2026-12-15",
+   "time": null,
+   "past": true,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "friday petrol",
+   "date": "2026-12-11",
+   "time": null,
+   "past": true,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "on 20 dec",
+   "date": "2025-12-20",
+   "time": null,
+   "past": true,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "25 tareekh ko",
+   "date": "2026-11-25",
+   "time": null,
+   "past": true,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "8 baje",
+   "date": null,
+   "time": "08:00",
+   "past": true,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "pichle jumme ko",
+   "date": "2026-12-11",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "last monday",
+   "date": "2026-12-14",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "last thursday",
+   "date": "2026-12-10",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "pichle hafte",
+   "date": "2026-12-10",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "pichle mahine",
+   "date": "2026-11-17",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "do din pehle",
+   "date": "2026-12-15",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "3 days ago",
+   "date": "2026-12-14",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "2 ghante pehle",
+   "date": "2026-12-17",
+   "time": "08:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal shaam 5 baje",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": ""
+  },
+  {
+   "text": "kal subah 9 baje",
+   "date": "2026-12-18",
+   "time": "09:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "aaj raat 9 baje",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal raat ko 10 baje",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal raat 12 baje",
+   "date": "2026-12-19",
+   "time": "00:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal raat barah baje",
+   "date": "2026-12-19",
+   "time": "00:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal 5 baje",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal paanch baje",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": ""
+  },
+  {
+   "text": "kal subah saat baje",
+   "date": "2026-12-18",
+   "time": "07:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal aath baje raat ko",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal dopahar 2 baje",
+   "date": "2026-12-18",
+   "time": "14:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal subah ke 5 baje",
+   "date": "2026-12-18",
+   "time": "05:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": ""
+  },
+  {
+   "text": "jumerat ki shaam 4 baje",
+   "date": "2026-12-24",
+   "time": "16:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal shaam",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal 7:30 baje shaam",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal sadhe 4 baje",
+   "date": "2026-12-18",
+   "time": "16:30",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal sadhe paanch baje",
+   "date": "2026-12-18",
+   "time": "17:30",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": ""
+  },
+  {
+   "text": "kal sawa 4 baje",
+   "date": "2026-12-18",
+   "time": "16:15",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal subah paune 9 baje",
+   "date": "2026-12-18",
+   "time": "08:45",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal dairh baje",
+   "date": "2026-12-18",
+   "time": "13:30",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal dhai baje",
+   "date": "2026-12-18",
+   "time": "14:30",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "dhai ghante baad",
+   "date": "2026-12-17",
+   "time": "12:30",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "aadhe ghante mein",
+   "date": "2026-12-17",
+   "time": "10:30",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "meeting kal 3 baje dairh ghante ke liye",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 90,
+   "rest": "meeting"
+  },
+  {
+   "text": "kal 3 se 5 baje class",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 120,
+   "rest": "class"
+  },
+  {
+   "text": "kal shaam 5 se 7 baje class",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 120,
+   "rest": "class"
+  },
+  {
+   "text": "kal shaam paanch se saat baje tak class",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 120,
+   "rest": "class"
+  },
+  {
+   "text": "kal subah 9 se 11 baje",
+   "date": "2026-12-18",
+   "time": "09:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 120,
+   "rest": null
+  },
+  {
+   "text": "kal 9 se 5 baje",
+   "date": "2026-12-18",
+   "time": "09:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 480,
+   "rest": null
+  },
+  {
+   "text": "kal raat 10 se 2 baje",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 240,
+   "rest": null
+  },
+  {
+   "text": "meeting tomorrow from 3 to 5pm",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 120,
+   "rest": null
+  },
+  {
+   "text": "meeting tomorrow 11am to 1pm",
+   "date": "2026-12-18",
+   "time": "11:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 120,
+   "rest": null
+  },
+  {
+   "text": "meeting tomorrow 11 to 1pm",
+   "date": "2026-12-18",
+   "time": "11:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 120,
+   "rest": null
+  },
+  {
+   "text": "meeting tomorrow at 3pm for 2 hours",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 120,
+   "rest": null
+  },
+  {
+   "text": "har juma ko",
+   "date": "2026-12-18",
+   "time": null,
+   "past": false,
+   "repeat": "weekly",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "har mahine ki 5 ko",
+   "date": "2027-01-05",
+   "time": null,
+   "past": false,
+   "repeat": "monthly",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "roz raat 9 baje",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "past": false,
+   "repeat": "daily",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "har subah 7 baje dawai",
+   "date": "2026-12-18",
+   "time": "07:00",
+   "past": false,
+   "repeat": "daily",
+   "minutes": 0,
+   "rest": "dawai"
+  },
+  {
+   "text": "har raat",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "past": false,
+   "repeat": "daily",
+   "minutes": 0,
+   "rest": ""
+  },
+  {
+   "text": "har saal",
+   "date": "2026-12-17",
+   "time": null,
+   "past": false,
+   "repeat": "yearly",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "gym every day at 6am",
+   "date": "2026-12-18",
+   "time": "06:00",
+   "past": false,
+   "repeat": "daily",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "class every monday at 10am",
+   "date": "2026-12-21",
+   "time": "10:00",
+   "past": false,
+   "repeat": "weekly",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "on the 1st of every month",
+   "date": "2027-01-01",
+   "time": null,
+   "past": false,
+   "repeat": "monthly",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "call Ali today",
+   "date": "2026-12-17",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "call Ali tomorrow",
+   "date": "2026-12-18",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": "call Ali"
+  },
+  {
+   "text": "call the day after tomorrow",
+   "date": "2026-12-19",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "trip in 2 weeks",
+   "date": "2026-12-31",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "exam on 20 dec",
+   "date": "2026-12-20",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "exam on December 20th",
+   "date": "2026-12-20",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "exam on the 5th",
+   "date": "2027-01-05",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "trip 5/1",
+   "date": "2027-01-05",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "trip 2027-02-03",
+   "date": "2027-02-03",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "meeting on mon",
+   "date": "2026-12-21",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "meeting thursday",
+   "date": "2026-12-24",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "call at 5:30 pm",
+   "date": "2026-12-17",
+   "time": "17:30",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "call at 9am",
+   "date": "2026-12-18",
+   "time": "09:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "call tomorrow at 14:15",
+   "date": "2026-12-18",
+   "time": "14:15",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "call at 4",
+   "date": "2026-12-17",
+   "time": "16:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "call at 8",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "call tomorrow at 8",
+   "date": "2026-12-18",
+   "time": "08:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "dinner tonight",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "check the oven in 20 minutes",
+   "date": "2026-12-17",
+   "time": "10:20",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "in 15 hours",
+   "date": "2026-12-18",
+   "time": "01:00",
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "kal mujhe do kitab do",
+   "date": "2026-12-18",
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": "mujhe do kitab do"
+  },
+  {
+   "text": "31 feb",
+   "date": null,
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "2027-02-30",
+   "date": null,
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "99/99",
+   "date": null,
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  },
+  {
+   "text": "99 baje",
+   "date": null,
+   "time": null,
+   "past": false,
+   "repeat": "none",
+   "minutes": 0,
+   "rest": null
+  }
+ ],
+ "amounts": [
+  {
+   "text": "chai 120",
+   "value": 120.0,
+   "currency": false,
+   "rest": "chai"
+  },
+  {
+   "text": "Rs 1500 petrol",
+   "value": 1500.0,
+   "currency": true,
+   "rest": "petrol"
+  },
+  {
+   "text": "Rs. 1,50,000",
+   "value": 150000.0,
+   "currency": true,
+   "rest": null
+  },
+  {
+   "text": "1,500/-",
+   "value": 1500.0,
+   "currency": true,
+   "rest": null
+  },
+  {
+   "text": "99.50 rupay",
+   "value": 99.5,
+   "currency": true,
+   "rest": null
+  },
+  {
+   "text": "5k",
+   "value": 5000.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "2.5k rs",
+   "value": 2500.0,
+   "currency": true,
+   "rest": null
+  },
+  {
+   "text": "2 hazar",
+   "value": 2000.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "paanch sau rupay",
+   "value": 500.0,
+   "currency": true,
+   "rest": ""
+  },
+  {
+   "text": "sau rupay",
+   "value": 100.0,
+   "currency": true,
+   "rest": null
+  },
+  {
+   "text": "do lakh",
+   "value": 200000.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "3 crore",
+   "value": 30000000.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "bees rupay",
+   "value": 20.0,
+   "currency": true,
+   "rest": null
+  },
+  {
+   "text": "pachaas hazar",
+   "value": 50000.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "dhai hazar",
+   "value": 2500.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "dairh lakh",
+   "value": 150000.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "sadhe teen hazar",
+   "value": 3500.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "sawa lakh",
+   "value": 125000.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "paune do lakh",
+   "value": 175000.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "aadha lakh",
+   "value": 50000.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "2 hazar 500",
+   "value": 2500.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "do hazar paanch sau rupay",
+   "value": 2500.0,
+   "currency": true,
+   "rest": null
+  },
+  {
+   "text": "1 lakh 50 hazar",
+   "value": 150000.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "teen sau pachaas",
+   "value": 350.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "mujhe paanch sau do",
+   "value": 500.0,
+   "currency": false,
+   "rest": "mujhe do"
+  },
+  {
+   "text": "5 kg aata 1200",
+   "value": 1200.0,
+   "currency": false,
+   "rest": "5 kg aata"
+  },
+  {
+   "text": "petrol 10 litre 2700",
+   "value": 2700.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "2 darjan ande 600",
+   "value": 600.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "paanch sau das baje",
+   "value": 500.0,
+   "currency": false,
+   "rest": null
+  },
+  {
+   "text": "room 12 ka kiraya 25000 rupay",
+   "value": 25000.0,
+   "currency": true,
+   "rest": null
+  }
+ ]
+}
