@@ -12,7 +12,7 @@ Plain HTML, CSS and JavaScript, with [three.js](https://threejs.org) for the 3D.
 
 | Section | What it does |
 |---|---|
-| Work | PakkaPata, Hivewreck and Tracker with their ads, then SarakNama, RoadScan, Margalla Wildfire Planner and BixiBud |
+| Work | PakkaPata, Hivewreck and Tracker with their ads, then Margalla Wildfire Planner, SarakNama, RoadScan and BixiBud |
 | Say it the way you talk | Type a plan or a price in Roman Urdu and see what my parser understands |
 | More projects | Five smaller projects with links to the code |
 | About | Experience, education, certificates and tools |
