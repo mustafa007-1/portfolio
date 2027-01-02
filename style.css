@@ -1,7 +1,7 @@
 @font-face { font-family: "Mona Sans"; src: url(assets/fonts/mona-sans.woff2) format("woff2"); font-weight: 200 900; font-stretch: 75% 125%; font-display: swap; }
 @font-face { font-family: "Name Nastaliq"; src: url(assets/fonts/nastaliq-name.woff2) format("woff2"); font-display: swap; }
 
-/* The colours come from the portrait: the wall in shade, and the sunlight on it. */
+/* The colours come from my first portrait: a wall in shade, and the sunlight on it. */
 :root {
   --wall: #171914;
   --shade: #10120e;
